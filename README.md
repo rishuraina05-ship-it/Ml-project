@@ -12,3 +12,7 @@ The focus is on understanding the full ML pipeline rather than model complexity.
 
 ## Model Choice
 A simple RandomForest model was chosen for reliability and ease of interpretation.
+
+## Limitations and Improvements
+This project uses a simple model and default parameters.
+Future improvements include hyperparameter tuning, validation strategies, and model comparison.
