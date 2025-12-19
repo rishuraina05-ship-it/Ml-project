@@ -9,3 +9,6 @@ The project includes data loading, preprocessing, model training, and evaluation
 
 ## Notes
 The focus is on understanding the full ML pipeline rather than model complexity.
+
+## Model Choice
+A simple RandomForest model was chosen for reliability and ease of interpretation.
