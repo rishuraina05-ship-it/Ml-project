@@ -1,2 +1,11 @@
-# Ml-project
-End-to-end machine learning project on real data
+## Overview
+This project demonstrates a simple end-to-end machine learning workflow on a real dataset.
+
+## Tech Stack
+Python, Pandas, Scikit-learn
+
+## Approach
+The project includes data loading, preprocessing, model training, and evaluation.
+
+## Notes
+The focus is on understanding the full ML pipeline rather than model complexity.
